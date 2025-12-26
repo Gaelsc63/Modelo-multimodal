@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Modelos entrenados
+*.pth
+*.pt
+*.onnx
+
+# Datos
+data/
+*.npy
+
+# Sistema
+.DS_Store
